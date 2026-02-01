@@ -1,0 +1,21 @@
+Practica 3: Gestion de Usuario y grupos.  (Comandos utilizados)
+sudo adduser wilmarian
+sudo passwd wilmarian
+sudo usermod -aG wheel wilmarian
+sudo groupadd guest
+sudo adduser clase
+sudo passwd clase
+groups wilmarian
+groups diaz
+groups clase
+cat /etc/groups
+cat /etc/group
+sudo userdel -r clase
+cat /etc/group
+sudo groupdel guest 
+cat /etc/group
+su wilmarian
+sudo userdel -r wilmarian
+cat /etc/group
+date
+

@@ -1,0 +1,27 @@
+   sudo su
+   ifconfig
+   ip route
+    sudo ifconfig ens33 192.168.17.78 netmask 255.255.255.0
+   ifconfig
+   nmtui
+   ifconfig
+   ntui
+   nmtui
+   ifconfig
+   reboot
+   if config
+   ifconfig
+   ip route
+   sudo ifconfig ens33 192.168.17.20 netmask 255.255.255.0
+   if config
+   ifconfig
+   nmtui
+   sudo ip address show dev ens33 
+   ifconfig
+   ip route
+   sudo ifconfig ens33 192.168.96 netmask 255.255.255.0
+   ifconfig
+   nmtui
+   sudo nano /etc/resolv.conf
+   cat /etc/resolv.conf
+

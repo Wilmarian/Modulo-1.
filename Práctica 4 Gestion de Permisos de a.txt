@@ -1,0 +1,56 @@
+Práctica 4: Gestion de Permisos de archivos. (Comandos)
+su -
+clear
+date
+ls
+cd DEstop
+cd Desktop
+mkdir materia
+la -l
+ls -l
+rm -ft materia
+rm -rf materia
+exit
+mkdir materia
+cd materia
+vi estudiante.txt
+vi estudiante.txt
+chmod 700 estudainte.txt
+chmod 700 estudiante.txt
+ls -l
+chmod 070 estudiante.txt
+ls -l
+cd ..
+mkdir materia2
+cd materia
+cp estudiante.txt ../materia2/
+cd ../materia2
+ls
+cd ..
+rm -rf materia
+rm -rf materia2
+dir
+mkdir hola
+dir
+rm -rf hola
+ls
+date
+
+Permisos.
+r = read (leer)
+w = write (escribir / modificar)
+x = execute (ejecutar)
+- = sin permiso
+
+Valores numéricos:
+7 = rwx
+6 = rw-
+5 = r-x
+4 = r--
+0 = ---
+
+000?
+Primer cero= propietario
+Segundo cero= grupo
+Ultimo cero = todos los demás
+
